@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="3a2e3ff8-4514-4aaf-a932-1f0f17c55e96" name="Changes" comment="">
+    <list default="true" id="3a2e3ff8-4514-4aaf-a932-1f0f17c55e96" name="Changes" comment="App for ats builder and resume builder">
       <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
@@ -76,5 +79,9 @@
       <updated>1758258354519</updated>
     </task>
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="App for ats builder and resume builder" />
+    <option name="LAST_COMMIT_MESSAGE" value="App for ats builder and resume builder" />
   </component>
 </project>
