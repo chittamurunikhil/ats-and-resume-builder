@@ -1,0 +1,38 @@
+# =========================
+# requirements.txt
+# For: Streamlit apps (Hugging Face local models OR OpenAI server-side)
+# =========================
+
+# --- Web UI ---
+streamlit>=1.18.0            # main UI framework
+
+# --- PDF export ---
+reportlab>=3.6.0             # PDF generation (ReportLab)
+
+# --- OpenAI (server-side client; used by the OpenAI-backed app) ---
+openai>=1.0.0                # official OpenAI Python client (server-side only)
+
+# --- Hugging Face / local model inference ---
+transformers>=4.30.0         # Hugging Face Transformers (pip-installable)
+torch>=2.1.0                 # PyTorch (required for most HF models and pipelines)
+accelerate>=0.20.0           # helpful for model inference/optimization (recommended)
+huggingface-hub>=0.13.0      # HF Hub utilities (model downloads, caching)
+sentencepiece>=0.1.98        # required by some tokenizers (T5, mBART, etc.)
+safetensors>=0.3.0           # optional but recommended for many HF model weights
+
+# --- Optional / convenience (recommended for robust deployments) ---
+python-dotenv>=1.0.0         # manage environment vars locally via .env files
+requests>=2.28.0             # HTTP utilities (common dependency)
+typing-extensions>=4.4.0     # compatibility for some packages on older Python
+
+# Notes:
+# - If you prefer installing transformers with the torch extra, you can run:
+#     pip install "transformers[torch]"
+#   OR keep the separate 'transformers' + 'torch' lines above.
+#
+# - For GPU acceleration with PyTorch, pick the correct torch wheel for your CUDA version
+#   using the official PyTorch "Get Started" selector (pip/conda instructions vary by CUDA).
+#   See PyTorch install guide for the proper pip wheel command for your system.
+#
+# - Pin exact versions if you want reproducible installs (e.g., transformes==4.47.0).
+#   The >= ranges above aim to be compatible while remaining flexible.
